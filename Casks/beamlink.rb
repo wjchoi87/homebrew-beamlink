@@ -9,6 +9,8 @@ cask "beamlink" do
 
   # Updates ship through the app's built-in Sparkle updater.
   auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "BeamLink.app"
 end

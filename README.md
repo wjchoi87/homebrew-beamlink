@@ -5,6 +5,8 @@ control of your Mac from an Android device.
 
 ## Install
 
+Requires an Apple Silicon Mac (M1 or later) running macOS 14 Sonoma or later.
+
 ```bash
 brew tap wjchoi87/beamlink
 brew trust wjchoi87/beamlink   # required by Homebrew 6.x for third-party taps
